@@ -2325,8 +2325,28 @@
   async function preloadBackgrounds() {
     
     const decos = [
-      { key: 'vert4_deco1', path: 'https://res.cloudinary.com/dv1t8m7k/image/upload/v1784012757/vert4_template_deco_01_scqvmr.png' },
-      { key: 'vert4_deco2', path: 'https://res.cloudinary.com/dv1t8m7k/image/upload/v1784008121/vert4_template_deco_02_gxvmmn.png' }
+      { key: 'vert4_deco1', path: './assets/strip4_deco_01.png' },
+      { key: 'vert4_deco2', path: './assets/strip4_deco_02.png' },
+      { key: 'strip4_deco_01', path: './assets/strip4_deco_01.png' },
+      { key: 'strip4_deco_02', path: './assets/strip4_deco_02.png' },
+      { key: 'strip4_deco_03', path: './assets/strip4_deco_03.png' },
+      { key: 'strip4_deco_04', path: './assets/strip4_deco_04.png' },
+      { key: 'strip4_deco_05', path: './assets/strip4_deco_05.png' },
+      { key: 'strip3_deco_01', path: './assets/strip3_deco_01.png' },
+      { key: 'strip3_deco_02', path: './assets/strip3_deco_02.png' },
+      { key: 'strip3_deco_03', path: './assets/strip3_deco_03.png' },
+      { key: 'strip3_deco_04', path: './assets/strip3_deco_04.png' },
+      { key: 'strip3_deco_05', path: './assets/strip3_deco_05.png' },
+      { key: 'grid22_deco_01', path: './assets/grid22_deco_01.png' },
+      { key: 'grid22_deco_02', path: './assets/grid22_deco_02.png' },
+      { key: 'grid22_deco_03', path: './assets/grid22_deco_03.png' },
+      { key: 'grid22_deco_04', path: './assets/grid22_deco_04.png' },
+      { key: 'grid22_deco_05', path: './assets/grid22_deco_05.png' },
+      { key: 'grid22v_deco_01', path: './assets/grid22v_deco_01.png' },
+      { key: 'grid22v_deco_02', path: './assets/grid22v_deco_02.png' },
+      { key: 'grid22v_deco_03', path: './assets/grid22v_deco_03.png' },
+      { key: 'grid22v_deco_04', path: './assets/grid22v_deco_04.png' },
+      { key: 'grid22v_deco_05', path: './assets/grid22v_deco_05.png' }
     ];
 
 
