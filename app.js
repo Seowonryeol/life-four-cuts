@@ -1846,47 +1846,47 @@
    */
 
   const BG_STYLES = [
-    { key: 'none',             label: '단색\nSolid',           deco: 'none',  layout: 'all', thumb: null },
-    { key: 'gradient_pink',    label: '핑크그라데이션\nPink Gradient',    deco: 'none',  layout: 'all', thumb: null },
-    { key: 'gradient_blue',    label: '블루그라데이션\nBlue Gradient',  deco: 'none',  layout: 'all', thumb: null },
-    { key: 'gradient_gold',    label: '골드글램\nGold Glam',       deco: 'none',  layout: 'all', thumb: null },
-    { key: 'retro_neon',       label: '레트로네온\nRetro Neon',     deco: 'none',  layout: 'all', thumb: null },
-    { key: 'sunset_orange',    label: '석양오렌지\nSunset Orange',  deco: 'none',  layout: 'all', thumb: null },
-    { key: 'matrix_green',     label: '매트릭스\nMatrix Green',  deco: 'none',  layout: 'all', thumb: null },
-    { key: 'cyber_wave',       label: '사이버웨이브\nCyber Wave',     deco: 'none',  layout: 'all', thumb: null },
-    { key: 'pastel_lavender',  label: '라벤더\nLavender',      deco: 'none',  layout: 'all', thumb: null },
-    { key: 'film_noir',        label: '필름누아르\nFilm Noir',       deco: 'none',  layout: 'all', thumb: null },
-    { key: 'pastel_bloom',     label: '파스텔블룸\nPastel Bloom',    deco: 'none',  layout: 'all', thumb: null },
-    { key: 'minimal_dots',     label: '미니멀닷\nMinimal Dots',    deco: 'none',  layout: 'all', thumb: null },
+    { key: 'none',             label: '단색\nSolid',           englishLabel: 'Solid',            deco: 'none',  layout: 'all', thumb: null },
+    { key: 'gradient_pink',    label: '핑크그라데이션\nPink Gradient',    englishLabel: 'Pink Gradient',     deco: 'none',  layout: 'all', thumb: null },
+    { key: 'gradient_blue',    label: '블루그라데이션\nBlue Gradient',  englishLabel: 'Blue Gradient',     deco: 'none',  layout: 'all', thumb: null },
+    { key: 'gradient_gold',    label: '골드글램\nGold Glam',       englishLabel: 'Gold Glam',        deco: 'none',  layout: 'all', thumb: null },
+    { key: 'retro_neon',       label: '레트로네온\nRetro Neon',     englishLabel: 'Retro Neon',        deco: 'none',  layout: 'all', thumb: null },
+    { key: 'sunset_orange',    label: '석양오렌지\nSunset Orange',  englishLabel: 'Sunset Orange',     deco: 'none',  layout: 'all', thumb: null },
+    { key: 'matrix_green',     label: '매트릭스\nMatrix Green',  englishLabel: 'Matrix Green',      deco: 'none',  layout: 'all', thumb: null },
+    { key: 'cyber_wave',       label: '사이버웨이브\nCyber Wave',     englishLabel: 'Cyber Wave',        deco: 'none',  layout: 'all', thumb: null },
+    { key: 'pastel_lavender',  label: '라벤더\nLavender',      englishLabel: 'Lavender',          deco: 'none',  layout: 'all', thumb: null },
+    { key: 'film_noir',        label: '필름누아르\nFilm Noir',       englishLabel: 'Film Noir',         deco: 'none',  layout: 'all', thumb: null },
+    { key: 'pastel_bloom',     label: '파스텔블룸\nPastel Bloom',    englishLabel: 'Pastel Bloom',      deco: 'none',  layout: 'all', thumb: null },
+    { key: 'minimal_dots',     label: '미니멀닷\nMinimal Dots',    englishLabel: 'Minimal Dots',      deco: 'none',  layout: 'all', thumb: null },
     
     // === Khmer Cambodian Custom Overlays (By Layout) ===
     // Strip 4 Cut (strip4)
-    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', deco: 'strip4_deco_01', layout: 'strip4', thumb: null },
-    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', deco: 'strip4_deco_02', layout: 'strip4', thumb: null },
-    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', deco: 'strip4_deco_03', layout: 'strip4', thumb: null },
-    { key: 'none', label: 'មិត្តភាពជាអមតៈ', deco: 'strip4_deco_04', layout: 'strip4', thumb: null },
-    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', deco: 'strip4_deco_05', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', englishLabel: 'School Festival', deco: 'strip4_deco_01', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', englishLabel: 'Dream & Shine', deco: 'strip4_deco_02', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', englishLabel: 'School Memories', deco: 'strip4_deco_03', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'មិត្តភាពជាអមតៈ', englishLabel: 'Best Friends Forever', deco: 'strip4_deco_04', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', englishLabel: 'Cheer Up Champion', deco: 'strip4_deco_05', layout: 'strip4', thumb: null },
 
     // Strip 3 Cut (strip3)
-    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', deco: 'strip3_deco_01', layout: 'strip3', thumb: null },
-    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', deco: 'strip3_deco_02', layout: 'strip3', thumb: null },
-    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', deco: 'strip3_deco_03', layout: 'strip3', thumb: null },
-    { key: 'none', label: 'មិត្តភាពជាអមតៈ', deco: 'strip3_deco_04', layout: 'strip3', thumb: null },
-    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', deco: 'strip3_deco_05', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', englishLabel: 'School Festival', deco: 'strip3_deco_01', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', englishLabel: 'Dream & Shine', deco: 'strip3_deco_02', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', englishLabel: 'School Memories', deco: 'strip3_deco_03', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'មិត្តភាពជាអមតៈ', englishLabel: 'Best Friends Forever', deco: 'strip3_deco_04', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', englishLabel: 'Cheer Up Champion', deco: 'strip3_deco_05', layout: 'strip3', thumb: null },
 
     // Grid 2x2 Square (grid22)
-    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', deco: 'grid22_deco_01', layout: 'grid22', thumb: null },
-    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', deco: 'grid22_deco_02', layout: 'grid22', thumb: null },
-    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', deco: 'grid22_deco_03', layout: 'grid22', thumb: null },
-    { key: 'none', label: 'មិត្តភាពជាអមតៈ', deco: 'grid22_deco_04', layout: 'grid22', thumb: null },
-    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', deco: 'grid22_deco_05', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', englishLabel: 'School Festival', deco: 'grid22_deco_01', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', englishLabel: 'Dream & Shine', deco: 'grid22_deco_02', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', englishLabel: 'School Memories', deco: 'grid22_deco_03', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'មិត្តភាពជាអមតៈ', englishLabel: 'Best Friends Forever', deco: 'grid22_deco_04', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', englishLabel: 'Cheer Up Champion', deco: 'grid22_deco_05', layout: 'grid22', thumb: null },
 
     // Grid 2x2 Portrait (grid22v)
-    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', deco: 'grid22v_deco_01', layout: 'grid22v', thumb: null },
-    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', deco: 'grid22v_deco_02', layout: 'grid22v', thumb: null },
-    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', deco: 'grid22v_deco_03', layout: 'grid22v', thumb: null },
-    { key: 'none', label: 'មិត្តភាពជាអមតៈ', deco: 'grid22v_deco_04', layout: 'grid22v', thumb: null },
-    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', deco: 'grid22v_deco_05', layout: 'grid22v', thumb: null }
+    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', englishLabel: 'School Festival', deco: 'grid22v_deco_01', layout: 'grid22v', thumb: null },
+    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', englishLabel: 'Dream & Shine', deco: 'grid22v_deco_02', layout: 'grid22v', thumb: null },
+    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', englishLabel: 'School Memories', deco: 'grid22v_deco_03', layout: 'grid22v', thumb: null },
+    { key: 'none', label: 'មិត្តភាពជាអមតៈ', englishLabel: 'Best Friends Forever', deco: 'grid22v_deco_04', layout: 'grid22v', thumb: null },
+    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', englishLabel: 'Cheer Up Champion', deco: 'grid22v_deco_05', layout: 'grid22v', thumb: null }
   ];
 
   /**
@@ -2081,21 +2081,44 @@
     if (!container) return;
     container.innerHTML = '';
 
+    const currentLayout = CONFIG.layouts[state.frame.layout] || CONFIG.layouts.strip;
+    const aspect = currentLayout.canvasWidth / currentLayout.canvasHeight;
+
     BG_STYLES.forEach((style, styleIdx) => {
-      // 레이아웃 조건 필터링 ('all'이거나 현재 레이아웃과 일치하는 경우만)
       if (style.layout && style.layout !== 'all' && style.layout !== state.frame.layout) return;
+      
       const item = document.createElement('div');
       item.className = 'style-option-item' + ((state.frame.bg === style.key && state.frame.deco === (style.deco || 'none')) ? ' active' : '');
       item.dataset.bg = style.key;
 
-      // 썸네일 캔버스
+      // 3번 요청: 미리보기 캔버스 내에 전체 프레임 비율이 잘림 없이 쏙 들어가도록 동적 축소 렌더링
       const thumb = document.createElement('canvas');
-      thumb.width  = 60;
-      thumb.height = 60;
-      drawBackground(thumb.getContext('2d'), 60, 60, style.key, state.frame.color);
+      const thumbW = 60;
+      const thumbH = Math.round(60 / aspect);
+      thumb.width = thumbW;
+      thumb.height = thumbH;
+      thumb.style.width = thumbW + 'px';
+      thumb.style.height = thumbH + 'px';
+
+      const thumbCtx = thumb.getContext('2d');
+      // 배경 그리기
+      drawBackground(thumbCtx, thumbW, thumbH, style.key, state.frame.color);
+
+      // 오버레이 데코가 있는 경우 전체 오버레이 이미지를 미리보기 캔버스에 축소 렌더링
+      const decoKey = style.deco || 'none';
+      if (decoKey !== 'none' && state.decoImages && state.decoImages[decoKey]) {
+        thumbCtx.drawImage(state.decoImages[decoKey], 0, 0, thumbW, thumbH);
+      }
 
       const lbl = document.createElement('span');
-      lbl.innerHTML = style.label.replace('\n', '<br>');
+      lbl.className = 'style-option-label';
+      
+      // 2번 요청: 크메르어 제목 하단에 영문 뜻 추가
+      if (style.englishLabel) {
+        lbl.innerHTML = `${style.label.replace('\n', '<br>')}<br><small style="opacity:0.75; font-size:9.5px; font-weight:normal; display:block; margin-top:2px;">(${style.englishLabel})</small>`;
+      } else {
+        lbl.innerHTML = style.label.replace('\n', '<br>');
+      }
 
       item.appendChild(thumb);
       item.appendChild(lbl);
@@ -2109,7 +2132,6 @@
       container.appendChild(item);
     });
 
-    // 커스텀 템플릿들 (IndexedDB에서 로드, 현재 레이아웃 필터)
     loadCustomTemplatesFromDB().then(templates => {
       templates
         .filter(t => !t.layout || t.layout === state.frame.layout)
@@ -2147,52 +2169,57 @@
       textColor = brightness < 100 ? '#ffffff' : '#000000';
     }
 
-    // 레이아웃 정보로 하단 여백 계산
+    // 커스텀 오버레이 템플릿(5종) 선택 여부 확인
+    const isCustomOverlay = state.frame.deco && (state.frame.deco.includes('_deco_') || state.frame.deco.startsWith('vert4_deco'));
+    
+    if (isCustomOverlay) {
+      textColor = '#ffffff';
+    }
+
     const layout = CONFIG.layouts[state.frame.layout] || CONFIG.layouts.strip;
     const positions = getPhotoPositions(state.frame.layout, layout);
     const lastPos = positions[positions.length - 1] || { y: 0, height: h * 0.8 };
-    const photoBottom = lastPos.y + lastPos.height; // 마지막 사진 하단 px
-    const bottomMargin = h - photoBottom;           // 여백 px
+    const photoBottom = lastPos.y + lastPos.height;
+    const bottomMargin = h - photoBottom;
 
-    // 텍스트 2줄이 들어갈 수 있는 최대 폰트 크기 계산
-    const usable = bottomMargin - 12; // 상하 6px 마진만 확보
-    if (usable < 20) return;          // 여백 부족 시 생략
+    const usable = bottomMargin - 12;
+    if (usable < 20) return;
 
-    const maxFontSize = Math.floor(usable / 2.3);  // 텍스트 크기 비율 확대 (2.8 -> 2.3)
-    let fontSize      = Math.min(maxFontSize, Math.round(w * 0.07)); // 최대 캔버스 너비의 7%
+    let fontSize = Math.min(Math.floor(usable / 2.3), Math.round(w * 0.07));
 
-    // grid22 레이아웃의 경우 워터마크 크기를 80%로 축소
     if (state.frame.layout === 'grid22' || state.frame.layout === 'grid22v') {
       fontSize = Math.round(fontSize * 0.80);
     }
 
-    if (fontSize < 12) return; // 최소 글자 한도 완화 (기존 14 -> 12)
+    if (fontSize < 12) return;
 
-    const brandSize = Math.round(fontSize * 1.1);
-    const dateSize  = fontSize;
-    const gap       = Math.round(fontSize * 0.3);
-    const bottomPad = Math.round(fontSize * 0.15) + 6;
+    const dateSize = fontSize;
 
     ctx.save();
     ctx.fillStyle = textColor;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'bottom';
-
-    // 날짜 텍스트 (맨 아래)
     ctx.font = `900 ${dateSize}px "Outfit", "Pretendard", sans-serif`;
-    const dateY = h - bottomPad;
-    ctx.fillText(date, w / 2, dateY);
 
-    // 브랜드 텍스트 (날짜 위)
-    ctx.font = `700 ${brandSize}px "Outfit", "Pretendard", sans-serif`;
-    ctx.fillText('Life Four Cuts', w / 2, dateY - dateSize - gap);
+    let dateY = h - (Math.round(fontSize * 0.15) + 6);
+
+    if (isCustomOverlay) {
+      // 커스텀 오버레이 템플릿 선택 시 하단 배너 바 상단 경계선 바로 위(배너와 사진 사이)로 날짜 위치 이동
+      const bannerHeight = (h >= 2800) ? 145 : 135;
+      const bannerTop = h - bannerHeight - 10;
+      dateY = bannerTop - 12;
+      ctx.shadowColor = 'rgba(0,0,0,0.6)';
+      ctx.shadowBlur = 4;
+      ctx.shadowOffsetY = 2;
+    }
+
+    // 1번 요청: 'Life Four Cuts' 브랜드 텍스트 완전히 제거하고 날짜만 그리기
+    ctx.fillText(date, w / 2, dateY);
 
     ctx.restore();
   }
 
-
-  // ============================================================
-  // === EDIT CANVAS RENDERER (편집 캔버스 렌더러) ===
+// === EDIT CANVAS RENDERER (편집 캔버스 렌더러) ===
   // ============================================================
 
   /**
