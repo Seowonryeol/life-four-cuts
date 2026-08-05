@@ -1846,20 +1846,47 @@
    */
 
   const BG_STYLES = [
-    { key: 'none',             label: 'ដើម\nSolid',           deco: 'none',  thumb: null },
-    { key: 'gradient_pink',    label: 'ផ្កា\nPink Gradient',    deco: 'none',  thumb: null },
-    { key: 'gradient_blue',    label: 'ពណ៌ខៀវ\nBlue Gradient',  deco: 'none',  thumb: null },
-    { key: 'gradient_gold',    label: 'មាស\nGold Glam',       deco: 'none',  thumb: null },
-    { key: 'retro_neon',       label: 'ណេអុង\nRetro Neon',     deco: 'none',  thumb: null },
-    { key: 'sunset_orange',    label: 'ថ្ងៃលិច\nSunset Orange',  deco: 'none',  thumb: null },
-    { key: 'matrix_green',     label: 'ម៉ាទ្រីស\nMatrix Green',  deco: 'none',  thumb: null },
-    { key: 'cyber_wave',       label: 'ស៊ីប័រ\nCyber Wave',     deco: 'none',  thumb: null },
-    { key: 'pastel_lavender',  label: 'ឡាវេនឌឺ\nLavender',      deco: 'none',  thumb: null },
-    { key: 'film_noir',        label: 'ហ្វីល\nFilm Noir',       deco: 'none',  thumb: null },
-    { key: 'pastel_bloom',     label: 'ផ្ការ\nPastel Bloom',    deco: 'none',  thumb: null },
-    { key: 'minimal_dots',     label: 'ចំណុច\nMinimal Dots',    deco: 'none',  thumb: null },
-    { key: 'vert4_bg1',        label: 'Template 1',            deco: 'vert4_deco1', thumb: null },
-    { key: 'vert4_bg2',        label: 'Template 2',            deco: 'vert4_deco2', thumb: null }
+    { key: 'none',             label: '단색\nSolid',           deco: 'none',  layout: 'all', thumb: null },
+    { key: 'gradient_pink',    label: '핑크그라데이션\nPink Gradient',    deco: 'none',  layout: 'all', thumb: null },
+    { key: 'gradient_blue',    label: '블루그라데이션\nBlue Gradient',  deco: 'none',  layout: 'all', thumb: null },
+    { key: 'gradient_gold',    label: '골드글램\nGold Glam',       deco: 'none',  layout: 'all', thumb: null },
+    { key: 'retro_neon',       label: '레트로네온\nRetro Neon',     deco: 'none',  layout: 'all', thumb: null },
+    { key: 'sunset_orange',    label: '석양오렌지\nSunset Orange',  deco: 'none',  layout: 'all', thumb: null },
+    { key: 'matrix_green',     label: '매트릭스\nMatrix Green',  deco: 'none',  layout: 'all', thumb: null },
+    { key: 'cyber_wave',       label: '사이버웨이브\nCyber Wave',     deco: 'none',  layout: 'all', thumb: null },
+    { key: 'pastel_lavender',  label: '라벤더\nLavender',      deco: 'none',  layout: 'all', thumb: null },
+    { key: 'film_noir',        label: '필름누아르\nFilm Noir',       deco: 'none',  layout: 'all', thumb: null },
+    { key: 'pastel_bloom',     label: '파스텔블룸\nPastel Bloom',    deco: 'none',  layout: 'all', thumb: null },
+    { key: 'minimal_dots',     label: '미니멀닷\nMinimal Dots',    deco: 'none',  layout: 'all', thumb: null },
+    
+    // === Khmer Cambodian Custom Overlays (By Layout) ===
+    // Strip 4 Cut (strip4)
+    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', deco: 'strip4_deco_01', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', deco: 'strip4_deco_02', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', deco: 'strip4_deco_03', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'មិត្តភាពជាអមតៈ', deco: 'strip4_deco_04', layout: 'strip4', thumb: null },
+    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', deco: 'strip4_deco_05', layout: 'strip4', thumb: null },
+
+    // Strip 3 Cut (strip3)
+    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', deco: 'strip3_deco_01', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', deco: 'strip3_deco_02', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', deco: 'strip3_deco_03', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'មិត្តភាពជាអមតៈ', deco: 'strip3_deco_04', layout: 'strip3', thumb: null },
+    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', deco: 'strip3_deco_05', layout: 'strip3', thumb: null },
+
+    // Grid 2x2 Square (grid22)
+    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', deco: 'grid22_deco_01', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', deco: 'grid22_deco_02', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', deco: 'grid22_deco_03', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'មិត្តភាពជាអមតៈ', deco: 'grid22_deco_04', layout: 'grid22', thumb: null },
+    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', deco: 'grid22_deco_05', layout: 'grid22', thumb: null },
+
+    // Grid 2x2 Portrait (grid22v)
+    { key: 'none', label: 'ពិធីបុណ្យសាលារៀន', deco: 'grid22v_deco_01', layout: 'grid22v', thumb: null },
+    { key: 'none', label: 'ហោះទៅរកក្តីស្រមៃ', deco: 'grid22v_deco_02', layout: 'grid22v', thumb: null },
+    { key: 'none', label: 'ការចងចាំដ៏មានតម្លៃ', deco: 'grid22v_deco_03', layout: 'grid22v', thumb: null },
+    { key: 'none', label: 'មិត្តភាពជាអមតៈ', deco: 'grid22v_deco_04', layout: 'grid22v', thumb: null },
+    { key: 'none', label: 'អ្នកគឺជាជើងឯកថ្ងៃនេះ', deco: 'grid22v_deco_05', layout: 'grid22v', thumb: null }
   ];
 
   /**
@@ -2054,13 +2081,11 @@
     if (!container) return;
     container.innerHTML = '';
 
-    BG_STYLES.forEach(style => {
-      // vert4_ 템플릿은 세로 네컷(strip4)에서만 표시
-      if (state.frame.layout !== 'strip4' && style.key.startsWith('vert4_')) return;
-      // strip4에서는 vert4_ 스타일과 기본 스타일(none 포함) 모두 표시
-      
+    BG_STYLES.forEach((style, styleIdx) => {
+      // 레이아웃 조건 필터링 ('all'이거나 현재 레이아웃과 일치하는 경우만)
+      if (style.layout && style.layout !== 'all' && style.layout !== state.frame.layout) return;
       const item = document.createElement('div');
-      item.className = 'style-option-item' + (state.frame.bg === style.key ? ' active' : '');
+      item.className = 'style-option-item' + ((state.frame.bg === style.key && state.frame.deco === (style.deco || 'none')) ? ' active' : '');
       item.dataset.bg = style.key;
 
       // 썸네일 캔버스
