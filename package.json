@@ -1,7 +1,7 @@
 {
   "name": "life-four-cuts",
   "version": "1.0.0",
-  "description": "",
+  "description": "KOICA & WFK Cambodia Khmer/English Life Four Cuts (ជីវិតបួនសន្លឹក) Photo Booth Web App with custom frames, filters, stickers, QR download, and email sharing.",
   "main": "app.js",
   "scripts": {
     "start": "node server.js",
